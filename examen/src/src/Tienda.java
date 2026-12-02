@@ -15,6 +15,9 @@ public final class Tienda {
         return inventario.remove(Objects.requireNonNull(lampara, "lampara"));
     }
 
+    
+    
+    
     public List<Lampara> getInventario() {
         return List.copyOf(inventario);
     }

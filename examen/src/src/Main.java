@@ -11,6 +11,9 @@ public final class Main {
         Lampara lamparaPared = new Lampara(
                 25, 18, 12, "negro", Lampara.TipoInstalacion.PARED);
 
+        
+        
+        
         tienda.comprarLampara(lamparaTecho);
         tienda.comprarLampara(lamparaPared);
         tienda.venderLampara(lamparaPared);

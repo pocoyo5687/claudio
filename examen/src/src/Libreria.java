@@ -6,6 +6,10 @@ public final class Libreria {
     private Libreria() {
     }
 
+    
+    
+    
+    
     public static double calcularSuperficie(Lampara lampara) {
         Objects.requireNonNull(lampara, "lampara");
         double alto = lampara.getAlto();

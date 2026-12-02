@@ -8,10 +8,17 @@ public final class Lampara {
         TECHO
     }
 
+   
     
     
     
-    private final double alto;
+    
+    
+    
+    
+
+
+    final double alto;
     private final double ancho;
     private final double profundidad;
     private final String color;

@@ -13,6 +13,13 @@ public final class Main {
 
         
         
+       
+        
+        
+        
+        
+        
+        
         
         tienda.comprarLampara(lamparaTecho);
         tienda.comprarLampara(lamparaPared);

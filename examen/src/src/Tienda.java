@@ -18,6 +18,13 @@ public final class Tienda {
     
     
     
+    
+    
+    
+    
+    
+    
+    
     public List<Lampara> getInventario() {
         return List.copyOf(inventario);
     }
